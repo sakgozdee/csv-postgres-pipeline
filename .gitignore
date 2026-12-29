@@ -1,0 +1,10 @@
+# Veri dosyaları (büyük; README'de nasıl indirileceği anlatılır)
+*.parquet
+*.csv
+
+# Python
+.venv/
+__pycache__/
+
+# Gizli bilgiler
+.env
